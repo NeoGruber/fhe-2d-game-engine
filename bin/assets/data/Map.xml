@@ -1,0 +1,17 @@
+<Map>
+    <!-- Player spawn -->
+    <EntityInstance name="Player" x="1.0" y="3.0"/>
+
+    <!-- Ground Platform -->
+    <EntityInstance name="LargePlatform" x="0.0" y="0.0"/>
+    <EntityInstance name="LargePlatform" x="5.0" y="0.0"/>
+    <EntityInstance name="LargePlatform" x="10.0" y="0.0"/>
+
+    <!-- Elevated Platforms -->
+    <EntityInstance name="MediumPlatform" x="4.0" y="2.5"/>
+    <EntityInstance name="SmallPlatform" x="8.0" y="4.0"/>
+
+    <!-- Floating Jump Block -->
+    <EntityInstance name="FloatingBlock" x="6.0" y="5.5"/>
+    <EntityInstance name="FloatingBlock" x="7.5" y="6.5"/>
+</Map>

@@ -1,0 +1,33 @@
+<EntityTypes>
+    <!-- Player Type -->
+    <EntityType name="Player">
+        <Category>Player</Category>
+        <Size x="1.0" y="2.0"/>
+        <Color r="255" g="255" b="255"/>
+    </EntityType>
+
+    <!-- Environment Types: Platforms -->
+    <EntityType name="SmallPlatform">
+        <Category>Environment</Category>
+        <Size x="2.0" y="0.5"/>
+        <Color r="150" g="75" b="0"/>
+    </EntityType>
+
+    <EntityType name="MediumPlatform">
+        <Category>Environment</Category>
+        <Size x="3.0" y="0.5"/>
+        <Color r="139" g="69" b="19"/>
+    </EntityType>
+
+    <EntityType name="LargePlatform">
+        <Category>Environment</Category>
+        <Size x="5.0" y="0.5"/>
+        <Color r="101" g="67" b="33"/>
+    </EntityType>
+
+    <EntityType name="FloatingBlock">
+        <Category>Environment</Category>
+        <Size x="1.0" y="1.0"/>
+        <Color r="184" g="134" b="11"/>
+    </EntityType>
+</EntityTypes>
